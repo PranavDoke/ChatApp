@@ -24,8 +24,7 @@ export default defineSchema({
     body: v.string(),
     deleted: v.optional(v.boolean()),
   })
-    .index("by_conversation", ["conversationId"])
-    .index("by_conversation_creation", ["conversationId"]),
+    .index("by_conversation", ["conversationId"]),
 
   presence: defineTable({
     userId: v.id("users"),

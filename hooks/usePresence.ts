@@ -11,14 +11,8 @@ export function usePresence() {
   useEffect(() => {
     if (!isAuthenticated) return;
 
-    // Send heartbeat immediately
     heartbeat();
-
-    // Then every 5 seconds
-    const interval = setInterval(() => {
-      heartbeat();
-    }, 5000);
-
+    const interval = setInterval(() => { heartbeat(); }, 5000);
     return () => clearInterval(interval);
   }, [isAuthenticated, heartbeat]);
 }

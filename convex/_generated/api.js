@@ -8,7 +8,7 @@
  * @module
  */
 
-import { anyApi } from "convex/server";
+import { anyApi, componentsGeneric } from "convex/server";
 
 /**
  * A utility for referencing Convex functions in your app's API.
@@ -18,7 +18,6 @@ import { anyApi } from "convex/server";
  * const myFunctionReference = api.myModule.myFunction;
  * ```
  */
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
-export const api: any = anyApi;
-// eslint-disable-next-line @typescript-eslint/no-explicit-any
-export const internal: any = anyApi;
+export const api = anyApi;
+export const internal = anyApi;
+export const components = componentsGeneric();

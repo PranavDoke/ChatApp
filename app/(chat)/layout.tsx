@@ -1,7 +1,5 @@
 "use client";
 
-import { useConvexAuth } from "convex/react";
-import { redirect } from "next/navigation";
 import StoreUser from "@/components/StoreUser";
 import { usePresence } from "@/hooks/usePresence";
 import Sidebar from "@/components/chat/Sidebar";
